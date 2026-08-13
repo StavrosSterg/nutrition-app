@@ -936,8 +936,19 @@ function importJSON() {
     rd.onload = () => {
       try {
         const data = JSON.parse(rd.result);
-        if (!data.ingredients || !data.meals) throw new Error('not a backup');
-        S = data; save(); applyTheme(); render(); toast('Backup restored');
+        if (data.ingredients && data.meals) {
+          S = data; save(); applyTheme(); render(); toast('Backup restored');
+        } else if (data.weightLog || data.fitness) {
+          // partial file — just body stats and weigh-ins, merged into what is here
+          if (data.fitness) Object.assign(S.fitness, data.fitness);
+          if (data.weightLog) {
+            const seen = new Set(S.weightLog.map(e => e.date));
+            S.weightLog.push(...data.weightLog.filter(e => !seen.has(e.date)));
+            S.weightLog.sort((a, b) => a.date.localeCompare(b.date));
+          }
+          save(); render();
+          toast(`Merged ${data.weightLog ? data.weightLog.length + ' weigh-ins' : 'body stats'}`);
+        } else throw new Error('unrecognised');
       } catch { toast('That file is not a valid backup'); }
     };
     rd.readAsText(file);

@@ -8,3 +8,8 @@ desktop.ini
 
 # Excel lock files, in case the workbook is ever kept alongside
 ~$*.xlsx
+
+# Personal body data — never publish this to a public repo.
+# Import it on the device via Body -> Import backup.
+my-body-data.json
+nutrition-backup-*.json

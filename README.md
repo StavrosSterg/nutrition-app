@@ -58,10 +58,22 @@ Plain HTML/CSS/JS — no build step, no dependencies, no server. All data lives 
 - A day has one slot of each type. The workbook's DAY 1 listed breakfast twice
   (coffee), worth 0.2 kcal; the app counts it once.
 
+## Your personal data is not in this repo
+
+`data/seed.json` ships the food, meal and price data only. Body stats start at a
+placeholder 80 kg / 20 % and the weigh-in history is empty, so nothing personal is
+published to a public URL.
+
+Your real numbers live in `my-body-data.json` next to this README — **git-ignored,
+never committed**. To load them on your phone: put that file somewhere the phone can
+reach (email it to yourself, or drop it in OneDrive), then in the app go to
+**Body → Import backup** and pick it. Weigh-ins merge by date, so importing twice is
+harmless. Or skip it entirely and just type today's weight into the Body tab.
+
 ## Backups
 
-Body → **Export backup** writes a JSON file. Import restores it. Do this before
-clearing browser data — that is the only copy.
+Body → **Export backup** writes a full JSON snapshot. Import restores it. Do this
+before clearing browser data — that is the only copy.
 
 ## Updating
 
