@@ -1,0 +1,10 @@
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Excel lock files, in case the workbook is ever kept alongside
+~$*.xlsx

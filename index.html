@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nutrition</title>
+<meta name="description" content="Meal planning, macro tracking and zero-waste shopping for Greek supermarkets.">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#1a1a19" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fcfcfb" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Nutrition">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<header class="appbar">
+  <h1 id="viewTitle">Today</h1>
+  <div class="appbar-actions">
+    <button id="storeBtn" class="chip chip-btn" type="button" title="Shopping store">Cheapest</button>
+    <button id="themeBtn" class="icon-btn" type="button" title="Toggle theme" aria-label="Toggle theme">◐</button>
+  </div>
+</header>
+
+<main id="view" class="view" tabindex="-1"></main>
+
+<nav class="tabbar" role="tablist" aria-label="Main">
+  <button class="tab" data-view="today"  role="tab" aria-selected="true"><span class="tab-ico">◉</span>Today</button>
+  <button class="tab" data-view="week"   role="tab" aria-selected="false"><span class="tab-ico">▤</span>Week</button>
+  <button class="tab" data-view="meals"  role="tab" aria-selected="false"><span class="tab-ico">◍</span>Meals</button>
+  <button class="tab" data-view="shop"   role="tab" aria-selected="false"><span class="tab-ico">▣</span>Shop</button>
+  <button class="tab" data-view="body"   role="tab" aria-selected="false"><span class="tab-ico">◔</span>Body</button>
+</nav>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head">
+      <h2 id="sheetTitle">·</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Close">✕</button>
+    </div>
+    <div id="sheetBody" class="sheet-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="./app.js"></script>
+</body>
+</html>

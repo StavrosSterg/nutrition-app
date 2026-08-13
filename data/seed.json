@@ -1,0 +1,4447 @@
+{
+ "meta": {
+  "source": "NUTRITION - 5MEALS - GREECE rev1.xlsx",
+  "generated": "2026-08-13",
+  "currency": "EUR",
+  "country": "GR",
+  "stores": [
+   {
+    "key": "sklavenitis",
+    "label": "Sklavenitis"
+   },
+   {
+    "key": "ab",
+    "label": "AB Vasilopoulos"
+   },
+   {
+    "key": "efresh",
+    "label": "e-Fresh"
+   },
+   {
+    "key": "masoutis",
+    "label": "Masoutis"
+   }
+  ]
+ },
+ "dv": {
+  "vitA": 1266.6666666666667,
+  "vitC": 110.0,
+  "vitD": 15.0,
+  "vitE": 10.0,
+  "vitK": 70.0,
+  "b1": 1.083,
+  "b2": 1.6,
+  "b3": 17.328,
+  "b5": 5.0,
+  "b6": 1.7,
+  "b7": 40.0,
+  "b9": 330.0,
+  "b12": 4.0,
+  "choline": 400.0,
+  "cholesterol": 200.0,
+  "sodium": 1500.0
+ },
+ "fitness": {
+  "weightKg": 88.0,
+  "bodyFat": 0.29,
+  "lbm": 62.48,
+  "bmr": 1719.568,
+  "tdee": 2063.4816,
+  "activity": "TDEE (exercise 1-3h/w)",
+  "targets": {
+   "cutting": {
+    "kcal": 1614.236528413284,
+    "protein": 182.74375793357933,
+    "carbs": 152.28646494464945,
+    "fat": 30.45729298892989
+   },
+   "bulking": {
+    "kcal": 2375.6688531365317,
+    "protein": 152.28646494464945,
+    "carbs": 304.5729298892989,
+    "fat": 60.91458597785978
+   },
+   "maintaining": {
+    "kcal": 2063.4816,
+    "protein": 152.28646494464945,
+    "carbs": 243.65834391143915,
+    "fat": 53.3002627306273
+   }
+  },
+  "factors": {
+   "cutting": {
+    "protein": 1.2,
+    "carbs": 1.0,
+    "fat": 0.2
+   },
+   "bulking": {
+    "protein": 1.0,
+    "carbs": 2.0,
+    "fat": 0.4
+   },
+   "maintaining": {
+    "protein": 1.0,
+    "carbs": 1.6,
+    "fat": 0.35
+   }
+  },
+  "activeGoal": "Maintaining"
+ },
+ "ingredients": [
+  {
+   "id": 5,
+   "name": "Egg white",
+   "kcal": 48.0,
+   "protein": 10.9,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 1.0,
+   "pdcaa": 1.0,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.004526748971193416,
+    "b5": 0.00205761316872428,
+    "b6": 0.0,
+    "b7": 0.00196,
+    "b12": 0.000823045267489712,
+    "choline": 0.011111111111111112,
+    "cholesterol": 0.0,
+    "sodium": 1.6584362139917694
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 3.68,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/ayga-voytyra-margarines-nopes-zymes-zomoi-psygeioy/ayga/aspradia-aygoy/aspradi-augou-hrusa-auga-apo-ellinika-auga-500ml-1610760/"
+    },
+    "efresh": {
+     "price": 3.79,
+     "pack": 500.0,
+     "link": "https://www.e-fresh.gr/el/aspradi-aygoy-nwpo-pasteriwmeno-fresko-xrysa-ayga-500g"
+    },
+    "masoutis": {
+     "price": 3.72,
+     "pack": 500.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CE%B1%CF%83%CF%80%CF%81%CE%AC%CE%B4%CE%B9"
+    }
+   }
+  },
+  {
+   "id": 37,
+   "name": "Boneless Smoked Haddock",
+   "kcal": 77.0,
+   "protein": 18.4,
+   "fat": 0.4,
+   "satFat": 0.1,
+   "carbs": 0.0,
+   "pdcaa": 0.95,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0011,
+    "b2": 0.0014,
+    "b5": 0.0028,
+    "b6": 0.0022,
+    "b7": 0.015,
+    "b12": 0.0237,
+    "choline": 0.95,
+    "cholesterol": 0.77,
+    "sodium": 4.64
+   },
+   "stores": {}
+  },
+  {
+   "id": 14,
+   "name": "Tuna Canned",
+   "kcal": 113.0,
+   "protein": 27.0,
+   "fat": 0.5,
+   "satFat": 0.2,
+   "carbs": 0.0,
+   "pdcaa": 0.9,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.001,
+    "b5": 0.002,
+    "b6": 0.004,
+    "b7": 0.03,
+    "b12": 0.03,
+    "choline": 0.293,
+    "cholesterol": 0.4117647058823529,
+    "sodium": 3.38
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.8,
+     "pack": 150.0,
+     "link": "https://www.sklavenitis.gr/trofima-pantopoleioy/konserves-kompostes/psaria-thalassina-se-konserva/fishermans-boat-tonos-se-nero-150gr-straggismeno-varos-243253/"
+    },
+    "efresh": {
+     "price": 6.44,
+     "pack": 320.0,
+     "link": "https://www.e-fresh.gr/el/tonos-se-nero-rio-mare-2x160-g"
+    },
+    "masoutis": {
+     "price": 3.69,
+     "pack": 320.0,
+     "link": "https://www.masoutis.gr/categories/item/mrgrand-tonos-se-nero-2x160gr?3168648="
+    }
+   }
+  },
+  {
+   "id": 36,
+   "name": "Boneless Cod Fillets",
+   "kcal": 80.0,
+   "protein": 17.9,
+   "fat": 0.9,
+   "satFat": 0.2,
+   "carbs": 0.0,
+   "pdcaa": 0.95,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0006,
+    "b2": 0.0008,
+    "b5": 0.0025,
+    "b6": 0.0014,
+    "b7": 0.013,
+    "b12": 0.0145,
+    "choline": 0,
+    "cholesterol": 0.52,
+    "sodium": 0.91
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 5.95,
+     "pack": 480.0,
+     "link": "https://www.sklavenitis.gr/katepsygmena/katepsygmena-psaria-thalassina/psaria-katepsygmena/mpakaliaros-pescanova-rolo-fileto-480gr-1458739/"
+    },
+    "efresh": {
+     "price": 5.73,
+     "pack": 425.0,
+     "link": "https://www.e-fresh.gr/el/mpakaliaros-rollock-fileto-katepsygmenos-pescanova-500gr-kb-425g"
+    },
+    "masoutis": {
+     "price": 6.99,
+     "pack": 510.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CE%BC%CF%80%CE%B1%CE%BA%CE%B1%CE%BB%CE%B9%CE%AC%CF%81%CE%BF%CF%82"
+    }
+   }
+  },
+  {
+   "id": 9,
+   "name": "Chicken breast",
+   "kcal": 106.0,
+   "protein": 24.0,
+   "fat": 1.1,
+   "satFat": 0.3,
+   "carbs": 0.0,
+   "pdcaa": 0.91,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.0014084507042253522,
+    "b5": 0.008450704225352112,
+    "b6": 0.005,
+    "b7": 0.02,
+    "b12": 0.004225352112676056,
+    "choline": 0.7338028169014085,
+    "cholesterol": 0.85,
+    "sodium": 0.74
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 11.2,
+     "pack": 700.0,
+     "link": "https://www.sklavenitis.gr/fresko-kreas/freska-poylerika/kotopoylo-stithos/nitsiakos-kotopoulo-fileto-stthos-elliniko-700gr-245829/"
+    },
+    "efresh": {
+     "price": 5.67,
+     "pack": 700.0,
+     "link": "https://www.e-fresh.gr/el/fileto-sththos-kotopoyla-artas-elaxisto-baros-700g"
+    },
+    "masoutis": {
+     "price": 9.95,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/nitsiakos-fileto-sththos-kotopoulo-nwpo?1373539="
+    }
+   }
+  },
+  {
+   "id": 11,
+   "name": "Yellowfin Tuna",
+   "kcal": 108.0,
+   "protein": 23.0,
+   "fat": 1.0,
+   "satFat": 0.2,
+   "carbs": 0.0,
+   "pdcaa": 0.9,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0012,
+    "b2": 0.0012,
+    "b5": 0.0028,
+    "b6": 0.0093,
+    "b7": 0.006,
+    "b12": 0.021,
+    "choline": 0.65,
+    "cholesterol": 0.39,
+    "sodium": 0.45
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 5.6,
+     "pack": 250.0,
+     "link": "https://www.sklavenitis.gr/katepsygmena/katepsygmena-psaria-thalassina/psaria-katepsygmena/tonos-fileto-se-merides-2x125gr-1534612/"
+    }
+   }
+  },
+  {
+   "id": 39,
+   "name": "Yogurt Total 0%",
+   "kcal": 54.0,
+   "protein": 10.3,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 3.0,
+   "pdcaa": 0.95,
+   "gi": 33.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.002,
+    "b5": 0.006,
+    "b6": 0.0,
+    "b7": 0.015,
+    "b12": 0.006,
+    "choline": 0.152,
+    "cholesterol": 0.0588,
+    "sodium": 0.9
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 5.35,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/giaoyrtia-kremes-galaktos-epidorpia-psygeioy/giaoyrtia/giaoyrtia-agelados-straggista/fage-total-giaourti-straggisto-0-1kg-1650135/"
+    },
+    "efresh": {
+     "price": 5.35,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/giaoyrti-straggisto-total-0-lipara-fage-1-kg"
+    },
+    "masoutis": {
+     "price": 3.88,
+     "pack": 600.0,
+     "link": "https://www.masoutis.gr/categories/item/fage-total-giaourti-straggisto-0--3x200gr?4075172="
+    }
+   }
+  },
+  {
+   "id": 45,
+   "name": "Squid",
+   "kcal": 49.0,
+   "protein": 10.7,
+   "fat": 0.2,
+   "satFat": 0.0,
+   "carbs": 1.1,
+   "pdcaa": 0.8,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0002,
+    "b2": 0.0041,
+    "b5": 0.005,
+    "b6": 0.001,
+    "b7": 0.01,
+    "b12": 0.013,
+    "choline": 0.65,
+    "cholesterol": 2.33,
+    "sodium": 0.44
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 4.45,
+     "pack": 510.0,
+     "link": "https://www.sklavenitis.gr/katepsygmena/katepsygmena-psaria-thalassina/chtapodia-kalamaria-soypies-katepsygmena/kalamari-kommeno-katharismeno-510gr-235740/"
+    },
+    "efresh": {
+     "price": 5.02,
+     "pack": 425.0,
+     "link": "https://www.e-fresh.gr/el/kalamari-kommeno-katepsygmeno-atlantikos-500g-kb425g"
+    },
+    "masoutis": {
+     "price": 5.49,
+     "pack": 530.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CE%BA%CE%B1%CE%BB%CE%B1%CE%BC%CE%AC%CF%81%CE%B9"
+    }
+   }
+  },
+  {
+   "id": 8,
+   "name": "Pork mince",
+   "kcal": 126.3,
+   "protein": 21.0,
+   "fat": 4.7,
+   "satFat": 1.8,
+   "carbs": 0.0,
+   "pdcaa": 1.0,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.008,
+    "b2": 0.003,
+    "b5": 0.008,
+    "b6": 0.008,
+    "b7": 0.01,
+    "b12": 0.005,
+    "choline": 0.787,
+    "cholesterol": 0.0,
+    "sodium": 2.43
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 4.0,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/fresko-kreas/fresko-choirino/kimas-choirinos/kimas-hoirinos-apahos-eisagogs-500gr-246223/"
+    },
+    "masoutis": {
+     "price": 7.9,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/kimas--spala--xoirinos-ellhnikos-nwpos?0492694="
+    }
+   }
+  },
+  {
+   "id": 46,
+   "name": "Sea Bream",
+   "kcal": 143.1,
+   "protein": 23.4,
+   "fat": 5.3,
+   "satFat": 1.1,
+   "carbs": 1.0,
+   "pdcaa": 1.0,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.001,
+    "b2": 0.001,
+    "b5": 0.007,
+    "b6": 0.004,
+    "b7": 0.0,
+    "b12": 0.003,
+    "choline": 0.65,
+    "cholesterol": 0.2667,
+    "sodium": 0.68
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 4.9,
+     "pack": 200.0,
+     "link": "https://www.sklavenitis.gr/fresko-psari-thalassina/psaria-ichthyokalliergeias/tsipoyres/tsipoura-fileto-ektrofis-elliniki-200gr-1589354/"
+    },
+    "efresh": {
+     "price": 7.4,
+     "pack": 420.0,
+     "link": "https://www.e-fresh.gr/el/tsipoyra-ydatokalliergeias-psarodhmos-420g"
+    }
+   }
+  },
+  {
+   "id": 7,
+   "name": "Beef 5% mince",
+   "kcal": 124.0,
+   "protein": 20.8,
+   "fat": 4.4,
+   "satFat": 2.1,
+   "carbs": 0.0,
+   "pdcaa": 0.92,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.003,
+    "b5": 0.009000000000000001,
+    "b6": 0.004,
+    "b7": 0.0,
+    "b12": 0.05,
+    "choline": 0.0,
+    "cholesterol": 0.78,
+    "sodium": 0.66
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 8.95,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/fresko-kreas/fresko-moschari/kimas-moscharisios/kimas-nearou-moshariou-sklavenitis-apahos-ollandias-500g/"
+    },
+    "efresh": {
+     "price": 13.45,
+     "pack": 500.0,
+     "link": "https://www.e-fresh.gr/el/boeios-kimas-prime-cuts-biologikos-eybiotopoi-500-g"
+    },
+    "masoutis": {
+     "price": 10.99,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/anamiktos-kimas--sththos-lapa--boeiou-ellhnikhs-ektrofhs-5mhnwn-gallias-50--xoirino--spala--ellhniko-50--?2335685="
+    }
+   }
+  },
+  {
+   "id": 10,
+   "name": "Turkey breast",
+   "kcal": 104.0,
+   "protein": 17.0,
+   "fat": 2.0,
+   "satFat": 1.0,
+   "carbs": 4.0,
+   "pdcaa": 0.9,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0004,
+    "b2": 0.0014,
+    "b5": 0.0087,
+    "b6": 0.0072,
+    "b7": 0.007,
+    "b12": 0.006,
+    "choline": 0.7,
+    "cholesterol": 0.6,
+    "sodium": 0.5
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 15.34,
+     "pack": 1300.0,
+     "link": "https://www.sklavenitis.gr/fresko-kreas/freska-poylerika/galopoyla-stithos/fileto-stithos-galopoula-nitsiakos-elliniko/"
+    },
+    "masoutis": {
+     "price": 7.43,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CE%B3%CE%B1%CE%BB%CE%BF%CF%80%CE%BF%CF%8D%CE%BB%CE%B1%20%CF%86%CE%B9%CE%BB%CE%AD%CF%84%CE%BF"
+    }
+   }
+  },
+  {
+   "id": 3,
+   "name": "Cottage Cheese",
+   "kcal": 62.6,
+   "protein": 9.2,
+   "fat": 0.6,
+   "satFat": 0.5,
+   "carbs": 5.1,
+   "pdcaa": 1.0,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.00021,
+    "b2": 0.001763699536147022,
+    "b5": 0.0022123893805309734,
+    "b6": 0.001,
+    "b7": 0.051,
+    "b12": 0.0063493183301292794,
+    "choline": 0.1747787610619469,
+    "cholesterol": 0.03571428571428571,
+    "sodium": 3.64
+   },
+   "stores": {
+    "efresh": {
+     "price": 3.58,
+     "pack": 225.0,
+     "link": "https://www.e-fresh.gr/el/tyri-flair-cottage-fage-225-g"
+    },
+    "masoutis": {
+     "price": 1.65,
+     "pack": 200.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=cottage"
+    }
+   }
+  },
+  {
+   "id": 12,
+   "name": "Octopus",
+   "kcal": 82.0,
+   "protein": 15.0,
+   "fat": 1.0,
+   "satFat": 0.0,
+   "carbs": 2.0,
+   "pdcaa": 0.75,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.0,
+    "b5": 0.005,
+    "b6": 0.004,
+    "b7": 0.0,
+    "b12": 0.2,
+    "choline": 0.65,
+    "cholesterol": 0.4823529411764706,
+    "sodium": 2.3
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 12.66,
+     "pack": 600.0,
+     "link": "https://www.sklavenitis.gr/katepsygmena/katepsygmena-psaria-thalassina/chtapodia-kalamaria-soypies-katepsygmena/htapodi-se-plokamia-pescanova-indonisias-600gr-1501241/"
+    },
+    "efresh": {
+     "price": 9.55,
+     "pack": 500.0,
+     "link": "https://www.e-fresh.gr/el/xtapodi-metrio-syrriknwsh-katepsygmeno-atlantikos-elaxisto-baros-500-g"
+    },
+    "masoutis": {
+     "price": 12.7,
+     "pack": 600.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CF%87%CF%84%CE%B1%CF%80%CF%8C%CE%B4%CE%B9"
+    }
+   }
+  },
+  {
+   "id": 31,
+   "name": "Ham",
+   "kcal": 129.3,
+   "protein": 16.0,
+   "fat": 6.3,
+   "satFat": 2.2,
+   "carbs": 2.1,
+   "pdcaa": 1.0,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.003,
+    "b2": 0.003,
+    "b5": 0.007,
+    "b6": 0.004,
+    "b7": 0.00168,
+    "b12": 0.004,
+    "choline": 0.624,
+    "cholesterol": 0.53,
+    "sodium": 15.0
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.95,
+     "pack": 300.0,
+     "link": "https://www.sklavenitis.gr/allantika/mpeikon-zampon-prosouto/zampon-mpouti-omoplati/buenas-zampon-mpouti-se-fetes-300gr-240944/"
+    },
+    "efresh": {
+     "price": 2.98,
+     "pack": 160.0,
+     "link": "https://www.e-fresh.gr/el/zampon-mpoyti-brasto-se-fetes-yfanths-160-g"
+    },
+    "masoutis": {
+     "price": 1.8,
+     "pack": 240.0,
+     "link": "https://www.masoutis.gr/categories/item/mrgrand-zampon-mpouti-fetes-prepack-240gr?4120341="
+    }
+   }
+  },
+  {
+   "id": 29,
+   "name": "Mozzarella",
+   "kcal": 163.8,
+   "protein": 20.0,
+   "fat": 9.0,
+   "satFat": 6.6,
+   "carbs": 0.7,
+   "pdcaa": 1.0,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.003,
+    "b5": 0.0,
+    "b6": 0.001,
+    "b7": 0.00088,
+    "b12": 0.009,
+    "choline": 0.154,
+    "cholesterol": 54.0,
+    "sodium": 7.0
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.22,
+     "pack": 125.0,
+     "link": "https://www.sklavenitis.gr/turokomika-futika-anapliromata/malaka-tyria/mozzarella-malaki-ricotta-mascarpone/royal-motsarela-freskia-45-lipara-125gr-240285/"
+    },
+    "efresh": {
+     "price": 2.18,
+     "pack": 125.0,
+     "link": "https://www.e-fresh.gr/el/tyri-mozzarella-granarolo-125-g"
+    },
+    "masoutis": {
+     "price": 2.39,
+     "pack": 200.0,
+     "link": "https://www.masoutis.gr/categories/item/mrgrand-mozzarella-trimmenh-200gr?3330149="
+    }
+   }
+  },
+  {
+   "id": 13,
+   "name": "Salmon (skinless & boneless)",
+   "kcal": 142.6,
+   "protein": 17.2,
+   "fat": 8.2,
+   "satFat": 1.1,
+   "carbs": 0.0,
+   "pdcaa": 1.0,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.002,
+    "b2": 0.001,
+    "b5": 0.007,
+    "b6": 0.002,
+    "b7": 0.01,
+    "b12": 0.03,
+    "choline": 0.946,
+    "cholesterol": 0.55,
+    "sodium": 0.67
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 11.4,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/katepsygmena/katepsygmena-psaria-thalassina/psaria-katepsygmena/solomos-fileto-4h125gr-1223871/"
+    },
+    "efresh": {
+     "price": 9.33,
+     "pack": 250.0,
+     "link": "https://www.e-fresh.gr/el/solomos-fileto-atlantikoy-katepsygmenos-pescanova-250g"
+    }
+   }
+  },
+  {
+   "id": 2,
+   "name": "Yogurt Total 2% (fruits)",
+   "kcal": 66.0,
+   "protein": 8.3,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 8.2,
+   "pdcaa": 0.95,
+   "gi": 33.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.002,
+    "b5": 0.006,
+    "b6": 0.0,
+    "b7": 0.015,
+    "b12": 0.006,
+    "choline": 0.152,
+    "cholesterol": 0.0588,
+    "sodium": 0.9
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 5.35,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/giaoyrtia-kremes-galaktos-epidorpia-psygeioy/giaoyrtia/giaoyrtia-agelados-straggista/total-giaourti-straggisto-2-1kg/"
+    },
+    "efresh": {
+     "price": 5.35,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/giaoyrti-straggisto-total-2-lipara-fage-1-kg"
+    },
+    "masoutis": {
+     "price": 5.35,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/fage-total-giaourti-straggisto-2--lipara-1kg?2007409="
+    }
+   }
+  },
+  {
+   "id": 38,
+   "name": "Salmon (smoked)",
+   "kcal": 185.0,
+   "protein": 22.3,
+   "fat": 9.9,
+   "satFat": 1.7,
+   "carbs": 1.5,
+   "pdcaa": 0.95,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0002,
+    "b2": 0.001,
+    "b5": 0.0087,
+    "b6": 0.0028,
+    "b7": 0.05,
+    "b12": 0.033,
+    "choline": 0.9,
+    "cholesterol": 0.23,
+    "sodium": 6.72
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 3.98,
+     "pack": 200.0,
+     "link": "https://www.sklavenitis.gr/orektika-delicatessen/psaria-pasta-kapnista-se-ladi/solomos-pestrofa/solomos-kapnistos-se-kommatia-norvigias-200gr-1455506/"
+    },
+    "efresh": {
+     "price": 3.25,
+     "pack": 70.0,
+     "link": "https://www.e-fresh.gr/el/kapnista-kommatia-apo-fileto-solomoy-se-fytiko-ladi-salmonpocket-trata-70g"
+    },
+    "masoutis": {
+     "price": 5.99,
+     "pack": 80.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CF%83%CE%BF%CE%BB%CE%BF%CE%BC%CF%8C%CF%82%20%CE%BA%CE%B1%CF%80%CE%BD%CE%B9%CF%83%CF%84%CF%8C%CF%82"
+    }
+   }
+  },
+  {
+   "id": 30,
+   "name": "Meatballs - Pork (Cooked)",
+   "kcal": 166.0,
+   "protein": 19.83,
+   "fat": 6.98,
+   "satFat": 3.0,
+   "carbs": 4.76,
+   "pdcaa": 0.9,
+   "gi": 70.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.005,
+    "b2": 0.002,
+    "b5": 0.007,
+    "b6": 0.0035,
+    "b7": 0.03,
+    "b12": 0.008,
+    "choline": 0.7,
+    "cholesterol": 0.7,
+    "sodium": 6.0
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 4.15,
+     "pack": 420.0,
+     "link": "https://www.sklavenitis.gr/fresko-kreas/freska-paraskeyasmata-kreaton-poylerikon/mpiftekia-keftedakia-kempap/sklavenitis-keftedakia-nopa-420gr-240978/"
+    },
+    "efresh": {
+     "price": 4.86,
+     "pack": 420.0,
+     "link": "https://www.e-fresh.gr/el/keftedakia-katepsygmena-nostimies-en-elladi-creta-farms-420-g"
+    },
+    "masoutis": {
+     "price": 3.89,
+     "pack": 420.0,
+     "link": "https://www.masoutis.gr/categories/item/creta-farms-en-elladi-nostimies-keftedakia-420gr?3369964="
+    }
+   }
+  },
+  {
+   "id": 47,
+   "name": "Chicken thigh fillets",
+   "kcal": 161.0,
+   "protein": 18.3,
+   "fat": 9.8,
+   "satFat": 2.6,
+   "carbs": 0.0,
+   "pdcaa": 0.91,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0012,
+    "b2": 0.0027,
+    "b5": 0.01,
+    "b6": 0.0023,
+    "b7": 0.00435,
+    "b12": 0.0027,
+    "choline": 0.457,
+    "cholesterol": 1.35,
+    "sodium": 0.87
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 12.4,
+     "pack": 650.0,
+     "link": "https://www.sklavenitis.gr/fresko-kreas/freska-poylerika/kotopoylo-mpoyti-fteroyga/mimikos-kotopoulo-fileto-mpouti-650gr-220483/"
+    },
+    "efresh": {
+     "price": 12.45,
+     "pack": 650.0,
+     "link": "https://www.e-fresh.gr/el/fileto-kotopoylo-apo-mpoyti-mimikos-650-g"
+    },
+    "masoutis": {
+     "price": 10.5,
+     "pack": 700.0,
+     "link": "https://www.masoutis.gr/categories/item/nitsiakos-fileto-mpouti-kotopoulo-ellhniko-nwpo-700gr-?1937564="
+    }
+   }
+  },
+  {
+   "id": 4,
+   "name": "Egg",
+   "kcal": 131.44,
+   "protein": 12.6,
+   "fat": 10.0,
+   "satFat": 3.3,
+   "carbs": 1.0,
+   "pdcaa": 0.97,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.000823045267489712,
+    "b2": 0.0049382716049382715,
+    "b5": 0.01440329218106996,
+    "b6": 0.0,
+    "b7": 0.01073,
+    "b12": 0.012757201646090535,
+    "choline": 2.5102880658436213,
+    "cholesterol": 3.72,
+    "sodium": 1.3991769547325104
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 2.7,
+     "pack": 580.0,
+     "link": "https://www.sklavenitis.gr/ayga-voytyra-margarines-nopes-zymes-zomoi-psygeioy/ayga/ayga-ahyrona/auga-ahurona-marata-mesaia-10tem-53-63g-1661329/"
+    },
+    "efresh": {
+     "price": 4.29,
+     "pack": 580.0,
+     "link": "https://www.e-fresh.gr/el/ayga-freska-medium-10tem-xrysa-ayga-53-63g"
+    },
+    "masoutis": {
+     "price": 2.99,
+     "pack": 580.0,
+     "link": "https://www.masoutis.gr/categories/item/mrgrand-auga-mesaia-10x53-63gr-?2464907="
+    }
+   }
+  },
+  {
+   "id": 32,
+   "name": "Broccoli",
+   "kcal": 38.0,
+   "protein": 4.4,
+   "fat": 0.9,
+   "satFat": 0.2,
+   "carbs": 1.8,
+   "pdcaa": 0.73,
+   "gi": 10.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.001,
+    "b2": 0.001,
+    "b5": 0.006,
+    "b6": 0.002,
+    "b7": 0.0,
+    "b12": 0.0,
+    "choline": 0.187,
+    "cholesterol": 0.0,
+    "sodium": 0.033
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 2.16,
+     "pack": 750.0,
+     "link": "https://www.sklavenitis.gr/katepsygmena/katepsygmena-lachanika-froyta/kalaboki-brokolo-katepsygmena/mprokolo-ainos-750gr-1129373/"
+    },
+    "efresh": {
+     "price": 4.2,
+     "pack": 500.0,
+     "link": "https://www.e-fresh.gr/el/mprokolo-biologiko-katepsygmeno-mparmpa-stathhs-500-g"
+    },
+    "masoutis": {
+     "price": 2.93,
+     "pack": 750.0,
+     "link": "https://www.masoutis.gr/categories/item/mparmpa-stathhs-mprokolo-750gr?0347328="
+    }
+   }
+  },
+  {
+   "id": 6,
+   "name": "Milk 2%",
+   "kcal": 50.0,
+   "protein": 3.0,
+   "fat": 2.0,
+   "satFat": 1.3,
+   "carbs": 5.0,
+   "pdcaa": 1.0,
+   "gi": 32.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0004,
+    "b2": 0.0018,
+    "b5": 0.0036,
+    "b6": 0.0004,
+    "b7": 0.03,
+    "b12": 0.005,
+    "choline": 0.16,
+    "cholesterol": 0.06,
+    "sodium": 0.44
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.05,
+     "pack": 1030.0,
+     "link": "https://www.sklavenitis.gr/galata-rofimata-chymoi-psygeioy/galata-psygeioy/galata-agelados-freska/marata-fresko-gala-elafru-15-1lt/"
+    },
+    "efresh": {
+     "price": 1.79,
+     "pack": 1030.0,
+     "link": "https://www.e-fresh.gr/el/gala-fresko-elafry-kathhmerina-delta-1-lt"
+    },
+    "masoutis": {
+     "price": 0.99,
+     "pack": 1030.0,
+     "link": "https://www.masoutis.gr/categories/item/masouths-apo-ton-topo-mas-gala-elafru-15--lipara-upshlhs-thermikhs-epeksergasias-1lt?4092003="
+    }
+   }
+  },
+  {
+   "id": 25,
+   "name": "Cucumber",
+   "kcal": 10.0,
+   "protein": 0.7,
+   "fat": 0.1,
+   "satFat": 0.0,
+   "carbs": 1.5,
+   "pdcaa": 0.73,
+   "gi": 15.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.0,
+    "b5": 0.0022556390977443606,
+    "b6": 0.001,
+    "b7": 0.00096,
+    "b12": 0.0,
+    "choline": 0.05714285714285714,
+    "cholesterol": 0.0,
+    "sodium": 0.02030075187969925
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.3,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/lachanika/ntomates-ntomatinia-aggoyria/aggourakia-eghoria/"
+    },
+    "efresh": {
+     "price": 6.9,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/aggoyrakia-mini-biologika-ellhnika-elaxisto-baros-1kg-3"
+    },
+    "masoutis": {
+     "price": 0.65,
+     "pack": 400.0,
+     "link": "https://www.masoutis.gr/categories/item/aggouria-ellhnika-a%CE%84-poiothta?0318451="
+    }
+   }
+  },
+  {
+   "id": 35,
+   "name": "Passata",
+   "kcal": 22.0,
+   "protein": 1.2,
+   "fat": 0.2,
+   "satFat": 0.1,
+   "carbs": 2.9,
+   "pdcaa": 0.73,
+   "gi": 15.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0013,
+    "b2": 0.0004,
+    "b5": 0.0011,
+    "b6": 0.0011,
+    "b7": 0.015,
+    "b12": 0.0,
+    "choline": 0.07,
+    "cholesterol": 0.0,
+    "sodium": 0.001
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.36,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/trofima-pantopoleioy/ntomatika/ntomata-passata/-1221484/"
+    },
+    "efresh": {
+     "price": 0.89,
+     "pack": 500.0,
+     "link": "https://www.e-fresh.gr/el/tomata-passata-omospondia-500-g"
+    },
+    "masoutis": {
+     "price": 0.78,
+     "pack": 500.0,
+     "link": "https://www.masoutis.gr/categories/item/pummaro-passata-tomatoxumos-klasikos-500gr?0002196="
+    }
+   }
+  },
+  {
+   "id": 22,
+   "name": "Cabbage",
+   "kcal": 32.0,
+   "protein": 1.7,
+   "fat": 0.4,
+   "satFat": 0.0,
+   "carbs": 4.1,
+   "pdcaa": 0.73,
+   "gi": 10.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.0006,
+    "b2": 0.0004,
+    "b5": 0.0021,
+    "b6": 0.0012,
+    "b7": 0.016,
+    "b12": 0.0,
+    "choline": 0.107,
+    "cholesterol": 0.0,
+    "sodium": 0.18
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.56,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/lachanika/lachana-karota-mprokola-koynoypidia/lahano-aspro-elliniko-226527/"
+    },
+    "efresh": {
+     "price": 1.57,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/laxano-kokkino-elaxisto-baros-1kg"
+    },
+    "masoutis": {
+     "price": 0.56,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CE%BB%CE%AC%CF%87%CE%B1%CE%BD%CE%BF"
+    }
+   }
+  },
+  {
+   "id": 23,
+   "name": "Lettuce",
+   "kcal": 14.0,
+   "protein": 0.7,
+   "fat": 0.3,
+   "satFat": 1.9,
+   "carbs": 3.0,
+   "pdcaa": 0.73,
+   "gi": 10.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.001,
+    "b2": 0.001,
+    "b5": 0.001,
+    "b6": 0.001,
+    "b7": 0.00025,
+    "b12": 0.0,
+    "choline": 0.134,
+    "cholesterol": 0.0,
+    "sodium": 0.28
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.78,
+     "pack": 350.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/lachanika/maroylia-roka-rapanakia-alla-salatika/maroulia-ellinika-224204/"
+    },
+    "efresh": {
+     "price": 1.35,
+     "pack": 350.0,
+     "link": "https://www.e-fresh.gr/el/maroyli-ellhniko-1tem"
+    },
+    "masoutis": {
+     "price": 1.5,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CE%BC%CE%B1%CF%81%CE%BF%CF%8D%CE%BB%CE%B9"
+    }
+   }
+  },
+  {
+   "id": 34,
+   "name": "Pepper",
+   "kcal": 20.0,
+   "protein": 1.0,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 5.0,
+   "pdcaa": 0.73,
+   "gi": 10.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.001,
+    "b2": 0.0,
+    "b5": 0.001,
+    "b6": 0.002,
+    "b7": 0.0,
+    "b12": 0.0,
+    "choline": 0.055,
+    "cholesterol": 0.0,
+    "sodium": 0.03
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 2.65,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/lachanika/melitzanes-kolokythia-piperies/piperies-prasines-ellinikes-224342/"
+    },
+    "efresh": {
+     "price": 2.84,
+     "pack": 750.0,
+     "link": "https://www.e-fresh.gr/el/piperies-prasines-xanthes-ellhnikes-elaxisto-baros-750g"
+    },
+    "masoutis": {
+     "price": 1.39,
+     "pack": 180.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CF%80%CE%B9%CF%80%CE%B5%CF%81%CE%B9%CE%AD%CF%82%20%CF%80%CF%81%CE%AC%CF%83%CE%B9%CE%BD%CE%B5%CF%82"
+    }
+   }
+  },
+  {
+   "id": 24,
+   "name": "Tomato",
+   "kcal": 18.0,
+   "protein": 0.88,
+   "fat": 0.2,
+   "satFat": 0.0,
+   "carbs": 3.92,
+   "pdcaa": 0.73,
+   "gi": 15.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.0,
+    "b5": 0.001,
+    "b6": 0.001,
+    "b7": 0.014,
+    "b12": 0.0,
+    "choline": 0.067,
+    "cholesterol": 0.0,
+    "sodium": 0.001
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.6,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/lachanika/ntomates-ntomatinia-aggoyria/ntomates-udroponias-eghories-1569024/"
+    },
+    "efresh": {
+     "price": 4.62,
+     "pack": 900.0,
+     "link": "https://www.e-fresh.gr/el/tomates-se-tsampi-ellhnikes-elaxisto-baros-900g-1"
+    },
+    "masoutis": {
+     "price": 1.6,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/tomates-ellhnikes-a%CE%84-poiothta?0317560="
+    }
+   }
+  },
+  {
+   "id": 15,
+   "name": "Potato",
+   "kcal": 77.0,
+   "protein": 2.0,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 17.0,
+   "pdcaa": 0.95,
+   "gi": 93.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.001,
+    "b2": 0.0,
+    "b5": 0.003,
+    "b6": 0.003,
+    "b7": 0.003,
+    "b12": 0.0,
+    "choline": 0.121,
+    "cholesterol": 0.0,
+    "sodium": 0.06
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.65,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/lachanika/patates-glykopatates-kolokasia-giam/patates-ellinikes-238554/"
+    },
+    "masoutis": {
+     "price": 0.83,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/patates-ellhnikes-a%CE%84-poiothta?0317479="
+    }
+   }
+  },
+  {
+   "id": 19,
+   "name": "Peach",
+   "kcal": 39.0,
+   "protein": 1.0,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 10.0,
+   "pdcaa": 0.76,
+   "gi": 42.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.0002,
+    "b2": 0.0003,
+    "b5": 0.0015,
+    "b6": 0.0003,
+    "b7": 0.004,
+    "b12": 0.0,
+    "choline": 0.061,
+    "cholesterol": 0.0,
+    "sodium": 0.0
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 2.0,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/froyta/rodakina-nektarinia-verikoka-koromila-moysmoyla/rodakina-ellinika-220510/"
+    },
+    "efresh": {
+     "price": 7.18,
+     "pack": 900.0,
+     "link": "https://www.e-fresh.gr/el/rodakina-biologika-ellhnika-elaxisto-baros-900g-2"
+    },
+    "masoutis": {
+     "price": 1.99,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CF%81%CE%BF%CE%B4%CE%AC%CE%BA%CE%B9%CE%BD%CE%B1"
+    }
+   }
+  },
+  {
+   "id": 20,
+   "name": "Melon",
+   "kcal": 34.0,
+   "protein": 0.84,
+   "fat": 0.19,
+   "satFat": 0.0,
+   "carbs": 8.16,
+   "pdcaa": 0.76,
+   "gi": 72.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.0004,
+    "b2": 0.0002,
+    "b5": 0.0011,
+    "b6": 0.0007,
+    "b7": 0.01,
+    "b12": 0.0,
+    "choline": 0.076,
+    "cholesterol": 0.0,
+    "sodium": 0.16
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.65,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/froyta/karpoyzia-peponia/peponia-ellinika-220508/"
+    },
+    "efresh": {
+     "price": 3.68,
+     "pack": 1750.0,
+     "link": "https://www.e-fresh.gr/el/peponi-ellhniko-elaxisto-baros-175kg-1"
+    },
+    "masoutis": {
+     "price": 0.65,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CF%80%CE%B5%CF%80%CF%8C%CE%BD%CE%B9"
+    }
+   }
+  },
+  {
+   "id": 48,
+   "name": "Spaghetti whole grained",
+   "kcal": 337.0,
+   "protein": 12.5,
+   "fat": 3.0,
+   "satFat": 0.0,
+   "carbs": 64.0,
+   "pdcaa": 0.5,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.005,
+    "b2": 0.0014,
+    "b5": 0.0098,
+    "b6": 0.0022,
+    "b7": 0.06,
+    "b12": 0.0,
+    "choline": 0.45,
+    "cholesterol": 0.0,
+    "sodium": 0.08
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.9,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/trofima-pantopoleioy/zymarika/makaronia/melissa-makaronia-spaggeti-oliks-alesis-500gr-221099/"
+    },
+    "masoutis": {
+     "price": 1.16,
+     "pack": 500.0,
+     "link": "https://www.masoutis.gr/categories/item/misko-spaggeti-olikhs-aleshs-no6-500gr?0307108="
+    }
+   }
+  },
+  {
+   "id": 33,
+   "name": "Onion",
+   "kcal": 40.0,
+   "protein": 1.0,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 9.0,
+   "pdcaa": 0.73,
+   "gi": 10.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.0,
+    "b5": 0.001,
+    "b6": 0.001,
+    "b7": 0.0005,
+    "b12": 0.0,
+    "choline": 0.061,
+    "cholesterol": 0.0,
+    "sodium": 0.04
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.72,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/lachanika/kremmydia-skorda-volvoi/kremmudia-xantha-ellinika-238553/"
+    },
+    "efresh": {
+     "price": 1.58,
+     "pack": 1500.0,
+     "link": "https://www.e-fresh.gr/el/kremmydia-xera-ellhnika-elaxisto-baros-15kg"
+    },
+    "masoutis": {
+     "price": 0.75,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/kremmudia-aspra-ellhnika-a%CE%84-poiothta?1245430="
+    }
+   }
+  },
+  {
+   "id": 16,
+   "name": "Spaghetti",
+   "kcal": 371.0,
+   "protein": 13.0,
+   "fat": 2.0,
+   "satFat": 0.0,
+   "carbs": 75.0,
+   "pdcaa": 0.5,
+   "gi": 43.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.001,
+    "b2": 0.001,
+    "b5": 0.004,
+    "b6": 0.001,
+    "b7": 0.01,
+    "b12": 0.0,
+    "choline": 0.0,
+    "cholesterol": 0.0,
+    "sodium": 0.06
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.58,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/trofima-pantopoleioy/zymarika/makaronia/-1221723/"
+    },
+    "efresh": {
+     "price": 1.18,
+     "pack": 500.0,
+     "link": "https://www.e-fresh.gr/el/spaggeti-no-6-misko-500g"
+    },
+    "masoutis": {
+     "price": 0.89,
+     "pack": 500.0,
+     "link": "https://www.masoutis.gr/categories/item/misko-makaronia-no6-500gr?0048066="
+    }
+   }
+  },
+  {
+   "id": 49,
+   "name": "Mandarin",
+   "kcal": 43.0,
+   "protein": 0.9,
+   "fat": 0.1,
+   "satFat": 0.0,
+   "carbs": 8.7,
+   "pdcaa": 0.75,
+   "gi": null,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.001,
+    "b2": 0.0,
+    "b5": 0.002,
+    "b6": 0.001,
+    "b7": 0.0014,
+    "b12": 0.0,
+    "choline": 0.102,
+    "cholesterol": 0.0,
+    "sodium": 0.02
+   },
+   "stores": {}
+  },
+  {
+   "id": 21,
+   "name": "Water-melon",
+   "kcal": 30.0,
+   "protein": 0.61,
+   "fat": 0.15,
+   "satFat": 0.0,
+   "carbs": 7.55,
+   "pdcaa": 0.76,
+   "gi": 75.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.0003,
+    "b2": 0.0002,
+    "b5": 0.0022,
+    "b6": 0.0005,
+    "b7": 0.01,
+    "b12": 0.0,
+    "choline": 0.041,
+    "cholesterol": 0.0,
+    "sodium": 0.01
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 0.27,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/froyta/karpoyzia-peponia/karpouzi-elliniko-1273252/"
+    },
+    "efresh": {
+     "price": 3.33,
+     "pack": 3700.0,
+     "link": "https://www.e-fresh.gr/el/karpoyzi-mini-ellhniko-elaxisto-baros-37kg"
+    },
+    "masoutis": {
+     "price": 0.8,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CE%BA%CE%B1%CF%81%CF%80%CE%BF%CF%8D%CE%B6%CE%B9"
+    }
+   }
+  },
+  {
+   "id": 26,
+   "name": "Quaker",
+   "kcal": 374.0,
+   "protein": 11.0,
+   "fat": 8.0,
+   "satFat": 1.3,
+   "carbs": 60.0,
+   "pdcaa": 0.5,
+   "gi": 50.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0046,
+    "b2": 0.0016,
+    "b5": 0.0112,
+    "b6": 0.001,
+    "b7": 0.2,
+    "b12": 0.0,
+    "choline": 0.4,
+    "cholesterol": 0.0,
+    "sodium": 0.02
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 2.84,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/eidi-proinoy-rofimata/dimitriaka-mpares/dimitriaka-vromis-muesli/quaker-nifades-vromis-olikis-alesis-500gr/"
+    },
+    "efresh": {
+     "price": 1.92,
+     "pack": 500.0,
+     "link": "https://www.e-fresh.gr/el/nifades-brwmhs-ellhnikes-bio-500g"
+    },
+    "masoutis": {
+     "price": 2.84,
+     "pack": 500.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=quaker%20%CE%B2%CF%81%CF%8E%CE%BC%CE%B7"
+    }
+   }
+  },
+  {
+   "id": 8,
+   "name": "Bread",
+   "kcal": 286.5,
+   "protein": 10.5,
+   "fat": 8.9,
+   "satFat": 0.3,
+   "carbs": 37.8,
+   "pdcaa": 0.4,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.004,
+    "b2": 0.003,
+    "b5": 0.005,
+    "b6": 0.0,
+    "b7": 0.0,
+    "b12": 0.003,
+    "choline": 0.146,
+    "cholesterol": 0.0,
+    "sodium": 4.53
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.79,
+     "pack": 720.0,
+     "link": "https://www.sklavenitis.gr/eidi-artozacharoplasteioy/psomi-typopoiimeno/psomi-gia-tost-sikalis-olikis/katselis-psomi-tost-olikis-alesis-720gr/"
+    },
+    "efresh": {
+     "price": 1.96,
+     "pack": 700.0,
+     "link": "https://www.e-fresh.gr/el/pswmi-gia-tost-olikhs-aleshs-sikalhs-geysh2-papadopoyloy-700-g"
+    },
+    "masoutis": {
+     "price": 1.86,
+     "pack": 700.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CF%84%CE%BF%CF%83%CF%84%20%CE%BF%CE%BB%CE%B9%CE%BA%CE%AE%CF%82%20%CE%AC%CE%BB%CE%B5%CF%83%CE%B7%CF%82"
+    }
+   }
+  },
+  {
+   "id": 50,
+   "name": "Rice brown",
+   "kcal": 362.0,
+   "protein": 7.5,
+   "fat": 2.7,
+   "satFat": 0.5,
+   "carbs": 76.2,
+   "pdcaa": 0.5,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0018,
+    "b2": 0.0004,
+    "b5": 0.0038,
+    "b6": 0.0051,
+    "b7": 0.0,
+    "b12": 0.0,
+    "choline": 0.0,
+    "cholesterol": 0.0,
+    "sodium": 0.004
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.05,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/trofima-pantopoleioy/ryzia/kastana-agria-ryzia/sklavenitis-ruzi-kastano-parboiled-500gr-1583544/"
+    },
+    "efresh": {
+     "price": 2.5,
+     "pack": 500.0,
+     "link": "https://www.e-fresh.gr/el/ryzi-kastano-10-3alfa-500-g"
+    }
+   }
+  },
+  {
+   "id": 51,
+   "name": "Frozen fruit mix",
+   "kcal": 46.0,
+   "protein": 0.6,
+   "fat": 0.2,
+   "satFat": 0.0,
+   "carbs": 9.4,
+   "pdcaa": 0.75,
+   "gi": 40.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0003,
+    "b2": 0.0004,
+    "b5": 0.003,
+    "b6": 0.0005,
+    "b7": 0.004,
+    "b12": 0.0,
+    "choline": 0.08,
+    "cholesterol": 0.0,
+    "sodium": 0.02
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 3.6,
+     "pack": 450.0,
+     "link": "https://www.sklavenitis.gr/katepsygmena/katepsygmena-lachanika-froyta/froyta-chymoi-katepsygmena/frouta-tou-dasous-ardo-mix-450gr-1620561/"
+    },
+    "efresh": {
+     "price": 5.9,
+     "pack": 300.0,
+     "link": "https://www.e-fresh.gr/el/froyta-toy-dasoys-biologika-katepsygmena-natural-cool-300-g"
+    }
+   }
+  },
+  {
+   "id": 52,
+   "name": "Croutons",
+   "kcal": 453.9,
+   "protein": 11.1,
+   "fat": 15.1,
+   "satFat": 1.65,
+   "carbs": 64.9,
+   "pdcaa": 0.4,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.006,
+    "b2": 0.0035,
+    "b5": 0.004,
+    "b6": 0.0005,
+    "b7": 0.02,
+    "b12": 0.0,
+    "choline": 0.12,
+    "cholesterol": 0.0,
+    "sodium": 7.0
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.02,
+     "pack": 50.0,
+     "link": "https://www.sklavenitis.gr/eidi-artozacharoplasteioy/kritsinia-paximadia-fryganies/fruganies-krouton/tipiak-krouton-gia-salata-ceasar-50gr-237677/"
+    },
+    "efresh": {
+     "price": 0.99,
+     "pack": 75.0,
+     "link": "https://www.e-fresh.gr/el/kroyton-olikhs-aleshs-elite-75-g"
+    },
+    "masoutis": {
+     "price": 1.02,
+     "pack": 50.0,
+     "link": "https://www.masoutis.gr/categories/index/search?text=%CE%BA%CF%81%CE%BF%CF%85%CF%84%CF%8C%CE%BD"
+    }
+   }
+  },
+  {
+   "id": 28,
+   "name": "Banana",
+   "kcal": 89.0,
+   "protein": 1.0,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 23.0,
+   "pdcaa": 0.76,
+   "gi": 50.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.00033898305084745765,
+    "b2": 0.0007627118644067797,
+    "b5": 0.003305084745762712,
+    "b6": 0.004,
+    "b7": 0.026016949152542372,
+    "b12": 0.0,
+    "choline": 0.09796610169491526,
+    "cholesterol": 0.0,
+    "sodium": 0.01
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.88,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/froyta/mpananes/chiquita-bananes-eisagogis/"
+    },
+    "efresh": {
+     "price": 2.26,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/mpananes-sxedon-wrimes-dole-elaxisto-baros-1kg-1"
+    },
+    "masoutis": {
+     "price": 1.88,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/chiquita-mpananes-eisagwghs-a%CE%84-poiothta?0317990="
+    }
+   }
+  },
+  {
+   "id": 17,
+   "name": "Rice (Laila basmati)",
+   "kcal": 358.0,
+   "protein": 6.0,
+   "fat": 1.0,
+   "satFat": 0.0,
+   "carbs": 79.0,
+   "pdcaa": 0.47,
+   "gi": 58.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.001,
+    "b2": 0.0,
+    "b5": 0.013,
+    "b6": 0.001,
+    "b7": 0.01,
+    "b12": 0.0,
+    "choline": 0.0,
+    "cholesterol": 0.0,
+    "sodium": 0.01
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.58,
+     "pack": 500.0,
+     "link": "https://www.sklavenitis.gr/trofima-pantopoleioy/ryzia/basmati-jasmine/sklavenitis-ruzi-basmati-aromatiko-eisagogis-500gr/"
+    },
+    "efresh": {
+     "price": 6.21,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/ryzi-basmati-3alfa-1-kg"
+    },
+    "masoutis": {
+     "price": 3.35,
+     "pack": 500.0,
+     "link": "https://www.masoutis.gr/categories/item/3alfa-ruzi-basmati-eisagwghs-500gr?3384823="
+    }
+   }
+  },
+  {
+   "id": 18,
+   "name": "Apple",
+   "kcal": 52.0,
+   "protein": 0.4,
+   "fat": 0.1,
+   "satFat": 0.0,
+   "carbs": 11.8,
+   "pdcaa": 0.76,
+   "gi": 40.0,
+   "loose": true,
+   "vitamins": {
+    "b1": 0.00017032967032967034,
+    "b2": 0.00025824175824175826,
+    "b5": 0.0006098901098901099,
+    "b6": 0.0,
+    "b7": 0.012472527472527473,
+    "b12": 0.0,
+    "choline": 0.034010989010989014,
+    "cholesterol": 0.0,
+    "sodium": 0.0104
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 1.93,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/freska-froyta-lachanika/froyta/mila-achladia-kydonia-aktinidia-rodia/mla-starkin-ellinika-231845/"
+    },
+    "efresh": {
+     "price": 2.76,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/mhla-starkin-ellhnika-elaxisto-baros-1kg-1"
+    },
+    "masoutis": {
+     "price": 1.93,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/mhla-kokkina-ellhnika-a%CE%84-poiothta?3339017="
+    }
+   }
+  },
+  {
+   "id": 41,
+   "name": "Pork Liver",
+   "kcal": 120.0,
+   "protein": 21.0,
+   "fat": 2.8,
+   "satFat": 1.2,
+   "carbs": 2.6,
+   "pdcaa": 1.0,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.003,
+    "b2": 0.02,
+    "b5": 0.05,
+    "b6": 0.01,
+    "b7": 0,
+    "b12": 0.19,
+    "choline": 0.0,
+    "cholesterol": 3.55,
+    "sodium": 0.49
+   },
+   "stores": {}
+  },
+  {
+   "id": 27,
+   "name": "Honey",
+   "kcal": 304.0,
+   "protein": 0.0,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 82.0,
+   "pdcaa": 1,
+   "gi": 58.0,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.0,
+    "b5": 0.001,
+    "b6": 0.0,
+    "b7": 0.0,
+    "b12": 0.0,
+    "choline": 0.022,
+    "cholesterol": 0.0,
+    "sodium": 0.04
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 14.92,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/eidi-proinoy-rofimata/melia-marmelades/melia/attik-meli-1kg-221495/"
+    },
+    "efresh": {
+     "price": 14.94,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/meli-apo-thymari-kai-alles-anthofories-attikh-1-kg"
+    },
+    "masoutis": {
+     "price": 14.8,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/attikh-meli-ellhniko-1kg?0026260="
+    }
+   }
+  },
+  {
+   "id": 1,
+   "name": "Olive oil",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "satFat": 14.0,
+   "carbs": 0.0,
+   "pdcaa": 1,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0,
+    "b2": 0.0,
+    "b5": 0.0,
+    "b6": 0.0,
+    "b7": 0.0,
+    "b12": 0.0,
+    "choline": 0.003,
+    "cholesterol": 0.0,
+    "sodium": 0.02
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 7.3,
+     "pack": 1000.0,
+     "link": "https://www.sklavenitis.gr/trofima-pantopoleioy/ladia-lipi/elaiolada/molon-lave-exairetiko-partheno-elaiolado-1lt-1591730/"
+    },
+    "efresh": {
+     "price": 10.13,
+     "pack": 1000.0,
+     "link": "https://www.e-fresh.gr/el/elaiolado-korwneikh-poikilia-xwrio-1lt"
+    },
+    "masoutis": {
+     "price": 6.99,
+     "pack": 1000.0,
+     "link": "https://www.masoutis.gr/categories/item/masouths-apo-ton-topo-mas-elaiolado-ekstra-partheno-1lt-?4015186="
+    }
+   }
+  },
+  {
+   "id": 40,
+   "name": "Coffee",
+   "kcal": 1.0,
+   "protein": 0.0,
+   "fat": 0.0,
+   "satFat": 0.0,
+   "carbs": 0.0,
+   "pdcaa": 0.5,
+   "gi": null,
+   "loose": false,
+   "vitamins": {
+    "b1": 0.0001,
+    "b2": 0.001,
+    "b5": 0.001,
+    "b6": 0.0,
+    "b7": 0.001,
+    "b12": 0.0,
+    "choline": 0.1,
+    "cholesterol": 0.0,
+    "sodium": 0.37
+   },
+   "stores": {
+    "sklavenitis": {
+     "price": 8.68,
+     "pack": 200.0,
+     "link": "https://www.sklavenitis.gr/eidi-proinoy-rofimata/kafedes-rofimata-afepsimata/kafedes-stigmis/nescafe-classic-stigmiaios-kafes-200gr-221372/"
+    },
+    "efresh": {
+     "price": 2.28,
+     "pack": 24.0,
+     "link": "https://www.e-fresh.gr/el/stigmiaios-kafes-se-sticks-nescafe-classic-20x2-g-1"
+    },
+    "masoutis": {
+     "price": 8.68,
+     "pack": 200.0,
+     "link": "https://www.masoutis.gr/categories/item/nescafe-classic-kafes-stigmiaios-200gr?0018283="
+    }
+   }
+  }
+ ],
+ "meals": [
+  {
+   "category": "LUNCH",
+   "name": "Chicken breast/Passata/Onion/Olive oil/Potato",
+   "items": [
+    {
+     "food": "Chicken breast",
+     "grams": 200.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Chicken breast/Passata/Onion/Rice (Laila basmati)",
+   "items": [
+    {
+     "food": "Chicken breast",
+     "grams": 200.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Chicken breast/Passata/Onion/Spaghetti",
+   "items": [
+    {
+     "food": "Chicken breast",
+     "grams": 200.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Spaghetti",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Chicken thigh fillets/Passata/Onion/Potato",
+   "items": [
+    {
+     "food": "Chicken thigh fillets",
+     "grams": 200.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Chicken thigh fillets/Passata/Onion/Rice (Laila basmati)",
+   "items": [
+    {
+     "food": "Chicken thigh fillets",
+     "grams": 200.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Pork mince/Passata/Onion/Potato",
+   "items": [
+    {
+     "food": "Pork mince",
+     "grams": 250.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Pork mince/Passata/Onion/Rice (Laila basmati)",
+   "items": [
+    {
+     "food": "Pork mince",
+     "grams": 250.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Pork mince/Passata/Onion/Spaghetti",
+   "items": [
+    {
+     "food": "Pork mince",
+     "grams": 250.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Spaghetti",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Sea Bream/Onion/Passata/Potato",
+   "items": [
+    {
+     "food": "Sea Bream",
+     "grams": 400.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Potato",
+     "grams": 300.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Sea Bream/Onion/Passata/Rice (Laila basmati)",
+   "items": [
+    {
+     "food": "Sea Bream",
+     "grams": 400.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Sea Bream/Onion/Passata/Spaghetti",
+   "items": [
+    {
+     "food": "Sea Bream",
+     "grams": 400.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Spaghetti",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Octopus/Potato/Olive oil",
+   "items": [
+    {
+     "food": "Octopus",
+     "grams": 800.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Octopus/Rice (Laila basmati)/Olive oil",
+   "items": [
+    {
+     "food": "Octopus",
+     "grams": 700.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 150.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Octopus/Spaghetti/Olive oil",
+   "items": [
+    {
+     "food": "Octopus",
+     "grams": 700.0
+    },
+    {
+     "food": "Spaghetti",
+     "grams": 150.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Salmon (skinless & boneless)/Potato",
+   "items": [
+    {
+     "food": "Salmon (skinless & boneless)",
+     "grams": 260.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Salmon (skinless & boneless)/Rice (Laila basmati)",
+   "items": [
+    {
+     "food": "Salmon (skinless & boneless)",
+     "grams": 260.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Salmon (skinless & boneless)/Spaghetti",
+   "items": [
+    {
+     "food": "Salmon (skinless & boneless)",
+     "grams": 260.0
+    },
+    {
+     "food": "Spaghetti",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Beef 5% mince/Olive oil/Passata/Onion/Potato",
+   "items": [
+    {
+     "food": "Beef 5% mince",
+     "grams": 250.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Beef 5% mince/Passata/Onion/Rice (Laila basmati)",
+   "items": [
+    {
+     "food": "Beef 5% mince",
+     "grams": 250.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Beef 5% mince/Passata/Onion/Spaghetti",
+   "items": [
+    {
+     "food": "Beef 5% mince",
+     "grams": 250.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Onion",
+     "grams": 100.0
+    },
+    {
+     "food": "Spaghetti",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Meatballs - Pork (Cooked)/Potato/Passata/Olive oil",
+   "items": [
+    {
+     "food": "Meatballs - Pork (Cooked)",
+     "grams": 350.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    },
+    {
+     "food": "Passata",
+     "grams": 250.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Boneless Cod Fillets/Boneless Smoked Haddock/Potato/Olive oil/",
+   "items": [
+    {
+     "food": "Boneless Cod Fillets",
+     "grams": 280.0
+    },
+    {
+     "food": "Boneless Smoked Haddock",
+     "grams": 280.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Salmon (skinless & boneless)/Potato/Olive oil/",
+   "items": [
+    {
+     "food": "Salmon (skinless & boneless)",
+     "grams": 260.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    }
+   ]
+  },
+  {
+   "category": "LUNCH",
+   "name": "Sea Bream/Potato/Olive oil/",
+   "items": [
+    {
+     "food": "Sea Bream",
+     "grams": 450.0
+    },
+    {
+     "food": "Potato",
+     "grams": 400.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    }
+   ]
+  },
+  {
+   "category": "DINNER",
+   "name": "Chicken breast/Olive oil/Broccoli",
+   "items": [
+    {
+     "food": "Chicken breast",
+     "grams": 150.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    },
+    {
+     "food": "Broccoli",
+     "grams": 350.0
+    }
+   ]
+  },
+  {
+   "category": "DINNER",
+   "name": "Meatballs - Pork (Cooked)/Cucumber",
+   "items": [
+    {
+     "food": "Meatballs - Pork (Cooked)",
+     "grams": 210.0
+    },
+    {
+     "food": "Cucumber",
+     "grams": 400.0
+    }
+   ]
+  },
+  {
+   "category": "DINNER",
+   "name": "Tuna Canned/Potato",
+   "items": [
+    {
+     "food": "Tuna Canned",
+     "grams": 112.0
+    },
+    {
+     "food": "Potato",
+     "grams": 300.0
+    }
+   ]
+  },
+  {
+   "category": "DINNER",
+   "name": "Tuna Canned/Rice (Laila basmati)",
+   "items": [
+    {
+     "food": "Tuna Canned",
+     "grams": 112.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 100.0
+    }
+   ]
+  },
+  {
+   "category": "DINNER",
+   "name": "Sea Bream/Olive oil/Potato",
+   "items": [
+    {
+     "food": "Sea Bream",
+     "grams": 260.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    },
+    {
+     "food": "Potato",
+     "grams": 350.0
+    }
+   ]
+  },
+  {
+   "category": "DINNER",
+   "name": "Sea Bream/Olive oil/Rice (Laila basmati)",
+   "items": [
+    {
+     "food": "Sea Bream",
+     "grams": 260.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    },
+    {
+     "food": "Rice (Laila basmati)",
+     "grams": 100.0
+    }
+   ]
+  },
+  {
+   "category": "DINNER",
+   "name": "Salmon (skinless & boneless)/Broccoli",
+   "items": [
+    {
+     "food": "Salmon (skinless & boneless)",
+     "grams": 250.0
+    },
+    {
+     "food": "Broccoli",
+     "grams": 375.0
+    }
+   ]
+  },
+  {
+   "category": "SALAD",
+   "name": "Cucumber/Tomato",
+   "items": [
+    {
+     "food": "Cucumber",
+     "grams": 350.0
+    },
+    {
+     "food": "Tomato",
+     "grams": 450.0
+    }
+   ]
+  },
+  {
+   "category": "SALAD",
+   "name": "Cucumber/Olive oil/Lettuce",
+   "items": [
+    {
+     "food": "Cucumber",
+     "grams": 350.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    },
+    {
+     "food": "Lettuce",
+     "grams": 300.0
+    }
+   ]
+  },
+  {
+   "category": "SALAD",
+   "name": "Cucumber/Croutons/Tomato",
+   "items": [
+    {
+     "food": "Cucumber",
+     "grams": 350.0
+    },
+    {
+     "food": "Croutons",
+     "grams": 50.0
+    },
+    {
+     "food": "Tomato",
+     "grams": 450.0
+    }
+   ]
+  },
+  {
+   "category": "SALAD",
+   "name": "Cucumber/Olive oil/Tomato",
+   "items": [
+    {
+     "food": "Cucumber",
+     "grams": 350.0
+    },
+    {
+     "food": "Olive oil",
+     "grams": 7.0
+    },
+    {
+     "food": "Tomato",
+     "grams": 450.0
+    }
+   ]
+  },
+  {
+   "category": "PRE_WORKOUT",
+   "name": "Banana/Chicken thigh fillets/Yogurt Total 0%",
+   "items": [
+    {
+     "food": "Banana",
+     "grams": 130.0
+    },
+    {
+     "food": "Chicken thigh fillets",
+     "grams": 125.0
+    },
+    {
+     "food": "Yogurt Total 0%",
+     "grams": 170.0
+    }
+   ]
+  },
+  {
+   "category": "PRE_WORKOUT",
+   "name": "Egg/Mozzarella/Banana",
+   "items": [
+    {
+     "food": "Egg",
+     "grams": 108.0
+    },
+    {
+     "food": "Mozzarella",
+     "grams": 125.0
+    },
+    {
+     "food": "Banana",
+     "grams": 130.0
+    }
+   ]
+  },
+  {
+   "category": "PRE_WORKOUT",
+   "name": "Tuna Canned/Ham/Bread/Cucumber",
+   "items": [
+    {
+     "food": "Tuna Canned",
+     "grams": 112.0
+    },
+    {
+     "food": "Ham",
+     "grams": 50.0
+    },
+    {
+     "food": "Bread",
+     "grams": 100.0
+    },
+    {
+     "food": "Cucumber",
+     "grams": 300.0
+    }
+   ]
+  },
+  {
+   "category": "PRE_WORKOUT",
+   "name": "Chicken thigh fillets/Banana/Apple/Cucumber",
+   "items": [
+    {
+     "food": "Chicken thigh fillets",
+     "grams": 125.0
+    },
+    {
+     "food": "Banana",
+     "grams": 130.0
+    },
+    {
+     "food": "Apple",
+     "grams": 140.0
+    },
+    {
+     "food": "Cucumber",
+     "grams": 300.0
+    }
+   ]
+  },
+  {
+   "category": "PRE_WORKOUT",
+   "name": "Chicken thigh fillets/Banana/Apple/Yogurt Total 0%",
+   "items": [
+    {
+     "food": "Chicken thigh fillets",
+     "grams": 125.0
+    },
+    {
+     "food": "Banana",
+     "grams": 130.0
+    },
+    {
+     "food": "Apple",
+     "grams": 140.0
+    },
+    {
+     "food": "Yogurt Total 0%",
+     "grams": 170.0
+    }
+   ]
+  },
+  {
+   "category": "POST_WORKOUT",
+   "name": "Banana/Chicken breast/Egg/",
+   "items": [
+    {
+     "food": "Banana",
+     "grams": 260.0
+    },
+    {
+     "food": "Chicken breast",
+     "grams": 125.0
+    },
+    {
+     "food": "Egg",
+     "grams": 108.0
+    }
+   ]
+  },
+  {
+   "category": "POST_WORKOUT",
+   "name": "Egg/Mozzarella/Mandarin",
+   "items": [
+    {
+     "food": "Egg",
+     "grams": 108.0
+    },
+    {
+     "food": "Mozzarella",
+     "grams": 125.0
+    },
+    {
+     "food": "Mandarin",
+     "grams": 150.0
+    }
+   ]
+  },
+  {
+   "category": "POST_WORKOUT",
+   "name": "Chicken thigh fillets/Yogurt Total 0%/Banana/Apple",
+   "items": [
+    {
+     "food": "Chicken thigh fillets",
+     "grams": 125.0
+    },
+    {
+     "food": "Yogurt Total 0%",
+     "grams": 170.0
+    },
+    {
+     "food": "Banana",
+     "grams": 130.0
+    },
+    {
+     "food": "Apple",
+     "grams": 140.0
+    }
+   ]
+  },
+  {
+   "category": "POST_WORKOUT",
+   "name": "Chicken thigh fillets/Banana/Yogurt Total 0%",
+   "items": [
+    {
+     "food": "Chicken thigh fillets",
+     "grams": 125.0
+    },
+    {
+     "food": "Banana",
+     "grams": 260.0
+    },
+    {
+     "food": "Yogurt Total 0%",
+     "grams": 170.0
+    }
+   ]
+  },
+  {
+   "category": "BREAKFAST",
+   "name": "Egg white/Ham/",
+   "items": [
+    {
+     "food": "Egg white",
+     "grams": 250.0
+    },
+    {
+     "food": "Ham",
+     "grams": 200.0
+    }
+   ]
+  },
+  {
+   "category": "BREAKFAST",
+   "name": "Milk 2%/Coffee/",
+   "items": [
+    {
+     "food": "Milk 2%",
+     "grams": 60.0
+    },
+    {
+     "food": "Coffee",
+     "grams": 20.0
+    }
+   ]
+  },
+  {
+   "category": "BREAKFAST",
+   "name": "Coffee/",
+   "items": [
+    {
+     "food": "Coffee",
+     "grams": 20.0
+    }
+   ]
+  }
+ ],
+ "days": [
+  {
+   "name": "DAY 1",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Banana/Chicken thigh fillets/Yogurt Total 0%"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Banana/Chicken breast/Egg/"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Chicken breast/Passata/Onion/Olive oil/Potato"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Chicken breast/Olive oil/Broccoli"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Olive oil/Tomato"
+    }
+   ]
+  },
+  {
+   "name": "DAY 2",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Banana/Chicken thigh fillets/Yogurt Total 0%"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Egg/Mozzarella/Mandarin"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Beef 5% mince/Olive oil/Passata/Onion/Potato"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Tuna Canned/Rice (Laila basmati)"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Tomato"
+    }
+   ]
+  },
+  {
+   "name": "DAY 3",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Egg/Mozzarella/Banana"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Chicken thigh fillets/Yogurt Total 0%/Banana/Apple"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Pork mince/Passata/Onion/Potato"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Tuna Canned/Potato"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Olive oil/Lettuce"
+    }
+   ]
+  },
+  {
+   "name": "DAY 4",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Chicken thigh fillets/Banana/Apple/Cucumber"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Chicken thigh fillets/Yogurt Total 0%/Banana/Apple"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Sea Bream/Onion/Passata/Potato"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Tuna Canned/Potato"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Tomato"
+    }
+   ]
+  },
+  {
+   "name": "DAY 5",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Egg/Mozzarella/Banana"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Chicken thigh fillets/Yogurt Total 0%/Banana/Apple"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Pork mince/Passata/Onion/Spaghetti"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Tuna Canned/Potato"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Tomato"
+    }
+   ]
+  },
+  {
+   "name": "DAY 6",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Chicken thigh fillets/Banana/Apple/Yogurt Total 0%"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Egg/Mozzarella/Mandarin"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Chicken breast/Passata/Onion/Rice (Laila basmati)"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Chicken breast/Olive oil/Broccoli"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Tomato"
+    }
+   ]
+  },
+  {
+   "name": "DAY 7",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Banana/Chicken thigh fillets/Yogurt Total 0%"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Chicken thigh fillets/Banana/Yogurt Total 0%"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Sea Bream/Onion/Passata/Potato"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Tuna Canned/Potato"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Tomato"
+    }
+   ]
+  },
+  {
+   "name": "DAY 8",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Chicken thigh fillets/Banana/Apple/Yogurt Total 0%"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Egg/Mozzarella/Mandarin"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Beef 5% mince/Passata/Onion/Spaghetti"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Tuna Canned/Potato"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Tomato"
+    }
+   ]
+  },
+  {
+   "name": "DAY 9",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Banana/Chicken thigh fillets/Yogurt Total 0%"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Chicken thigh fillets/Yogurt Total 0%/Banana/Apple"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Sea Bream/Potato/Olive oil/"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Tuna Canned/Rice (Laila basmati)"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Tomato"
+    }
+   ]
+  },
+  {
+   "name": "DAY 10",
+   "slots": [
+    {
+     "slot": "PRE_WORKOUT",
+     "meal": "Banana/Chicken thigh fillets/Yogurt Total 0%"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "POST_WORKOUT",
+     "meal": "Chicken thigh fillets/Banana/Yogurt Total 0%"
+    },
+    {
+     "slot": "LUNCH",
+     "meal": "Salmon (skinless & boneless)/Potato/Olive oil/"
+    },
+    {
+     "slot": "BREAKFAST",
+     "meal": "Coffee/"
+    },
+    {
+     "slot": "DINNER",
+     "meal": "Tuna Canned/Rice (Laila basmati)"
+    },
+    {
+     "slot": "SALAD",
+     "meal": "Cucumber/Tomato"
+    }
+   ]
+  }
+ ],
+ "week": [
+  "DAY 1",
+  "DAY 8",
+  "DAY 1",
+  "DAY 2",
+  "DAY 8",
+  "DAY 9",
+  "DAY 10"
+ ],
+ "weightLog": [
+  {
+   "date": "2020-08-17",
+   "weight": 77.3,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-08-18",
+   "weight": 75.9,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-08-19",
+   "weight": 76.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-08-20",
+   "weight": 76.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-08-21",
+   "weight": 76.6,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 960.0
+  },
+  {
+   "date": "2020-08-22",
+   "weight": 77.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 3022.51
+  },
+  {
+   "date": "2020-08-23",
+   "weight": 77.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 770.79
+  },
+  {
+   "date": "2020-08-24",
+   "weight": 78.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-08-25",
+   "weight": 77.8,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-08-26",
+   "weight": 77.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-08-27",
+   "weight": 77.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-08-28",
+   "weight": 77.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 3627.5
+  },
+  {
+   "date": "2020-08-29",
+   "weight": 78.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1517.0
+  },
+  {
+   "date": "2020-08-30",
+   "weight": 78.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 3045.0
+  },
+  {
+   "date": "2020-08-31",
+   "weight": 78.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-01",
+   "weight": 78.6,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-02",
+   "weight": 78.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-03",
+   "weight": 78.7,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-04",
+   "weight": 78.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-05",
+   "weight": 78.0,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-06",
+   "weight": 78.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1509.6290909090908
+  },
+  {
+   "date": "2020-09-07",
+   "weight": 78.9,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 182.68
+  },
+  {
+   "date": "2020-09-08",
+   "weight": 77.7,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": -400.0
+  },
+  {
+   "date": "2020-09-09",
+   "weight": 76.3,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-10",
+   "weight": 77.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 89.0
+  },
+  {
+   "date": "2020-09-11",
+   "weight": 77.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 3500.0
+  },
+  {
+   "date": "2020-09-12",
+   "weight": 77.7,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 3500.0
+  },
+  {
+   "date": "2020-09-13",
+   "weight": 77.9,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 4000.0
+  },
+  {
+   "date": "2020-09-14",
+   "weight": 78.6,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-15",
+   "weight": 77.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 878.4
+  },
+  {
+   "date": "2020-09-16",
+   "weight": 77.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 465.0
+  },
+  {
+   "date": "2020-09-17",
+   "weight": 77.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 169.0
+  },
+  {
+   "date": "2020-09-18",
+   "weight": 77.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 2252.8732394366198
+  },
+  {
+   "date": "2020-09-19",
+   "weight": 78.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": -556.0
+  },
+  {
+   "date": "2020-09-20",
+   "weight": 78.7,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 226.73999999999995
+  },
+  {
+   "date": "2020-09-21",
+   "weight": 78.0,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 200.0
+  },
+  {
+   "date": "2020-09-22",
+   "weight": 77.9,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 190.0
+  },
+  {
+   "date": "2020-09-23",
+   "weight": 78.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 152.0
+  },
+  {
+   "date": "2020-09-24",
+   "weight": 78.3,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1030.6348000000003
+  },
+  {
+   "date": "2020-09-25",
+   "weight": 78.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 657.5
+  },
+  {
+   "date": "2020-09-26",
+   "weight": 78.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1000.0
+  },
+  {
+   "date": "2020-09-27",
+   "weight": 78.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1500.0
+  },
+  {
+   "date": "2020-09-28",
+   "weight": 79.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1000.0
+  },
+  {
+   "date": "2020-09-29",
+   "weight": 78.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-09-30",
+   "weight": 78.7,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 2499.4230303030304
+  },
+  {
+   "date": "2020-10-01",
+   "weight": 78.6,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1445.0
+  },
+  {
+   "date": "2020-10-02",
+   "weight": 80.0,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-10-03",
+   "weight": 79.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 4149.0
+  },
+  {
+   "date": "2020-10-04",
+   "weight": 79.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 2083.75
+  },
+  {
+   "date": "2020-10-05",
+   "weight": 80.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1020.0
+  },
+  {
+   "date": "2020-10-06",
+   "weight": 79.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-10-07",
+   "weight": 79.6,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 120.0
+  },
+  {
+   "date": "2020-10-08",
+   "weight": 79.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1418.19
+  },
+  {
+   "date": "2020-10-09",
+   "weight": 79.6,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-10-10",
+   "weight": 79.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 3500.0
+  },
+  {
+   "date": "2020-10-11",
+   "weight": 78.8,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 3000.0
+  },
+  {
+   "date": "2020-10-12",
+   "weight": 79.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-10-13",
+   "weight": 78.8,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-10-14",
+   "weight": 78.3,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 152.60000000000002
+  },
+  {
+   "date": "2020-10-15",
+   "weight": 78.8,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 2780.5333333333333
+  },
+  {
+   "date": "2020-10-16",
+   "weight": 80.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1500.0
+  },
+  {
+   "date": "2020-10-17",
+   "weight": 79.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 3500.0
+  },
+  {
+   "date": "2020-10-18",
+   "weight": 80.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 3500.0
+  },
+  {
+   "date": "2020-10-19",
+   "weight": 81.2,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-10-20",
+   "weight": 79.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 73.0
+  },
+  {
+   "date": "2020-10-21",
+   "weight": 79.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 252.5
+  },
+  {
+   "date": "2020-10-22",
+   "weight": 79.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 305.5
+  },
+  {
+   "date": "2020-10-23",
+   "weight": 79.9,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1859.7575757575758
+  },
+  {
+   "date": "2020-10-24",
+   "weight": 79.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 2500.0
+  },
+  {
+   "date": "2020-10-25",
+   "weight": 79.3,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 2500.0
+  },
+  {
+   "date": "2020-10-26",
+   "weight": 80.0,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-10-27",
+   "weight": 79.8,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 540.4
+  },
+  {
+   "date": "2020-10-28",
+   "weight": 79.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-10-29",
+   "weight": 79.5,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 247.0
+  },
+  {
+   "date": "2020-10-30",
+   "weight": 79.3,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 691.5
+  },
+  {
+   "date": "2020-10-31",
+   "weight": 80.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-11-01",
+   "weight": 80.0,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Random",
+   "extraKcal": 2800.0
+  },
+  {
+   "date": "2020-11-02",
+   "weight": 79.9,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance"
+  },
+  {
+   "date": "2020-11-03",
+   "weight": 80.3,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1000.0
+  },
+  {
+   "date": "2020-11-04",
+   "weight": 80.1,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 1562.4
+  },
+  {
+   "date": "2020-11-05",
+   "weight": 79.8,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0,
+   "plan": "Maintenance",
+   "extraKcal": 737.04
+  },
+  {
+   "date": "2022-01-03",
+   "weight": 76.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0
+  },
+  {
+   "date": "2022-01-22",
+   "weight": 75.4,
+   "waist": 840.0,
+   "hip": 940.0,
+   "chest": 960.0,
+   "shoulderGirth": 1175.0,
+   "neck": 365.0,
+   "biceps": 330.0,
+   "forearms": 300.0,
+   "thighs": 550.0,
+   "calves": 370.0
+  },
+  {
+   "date": "2022-02-05",
+   "weight": 75.9,
+   "waist": 810.0,
+   "hip": 898.0,
+   "chest": 994.0,
+   "shoulderGirth": 1152.0,
+   "neck": 359.0,
+   "biceps": 320.0,
+   "forearms": 263.0,
+   "thighs": 550.0,
+   "calves": 349.0
+  }
+ ]
+}
